@@ -41,7 +41,9 @@ class Diya:
 
 <div align="center">
 
-<img width="95%" alt="GitHub profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DIYAAHH-18&theme=tokyonight"/>
+<h3>✦ Diya Kanabar — Contribution Activity ✦</h3>
+
+<a href="https://github.com/DIYAAHH-18"><img width="95%" alt="Diya Kanabar contribution activity" src="https://github-readme-activity-graph.vercel.app/graph?username=DIYAAHH-18&custom_title=Diya%20Kanabar&theme=tokyo-night&hide_border=true"/></a>
 
 <img width="49%" alt="Languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DIYAAHH-18&theme=tokyonight"/>
 <img width="49%" alt="GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DIYAAHH-18&theme=tokyonight"/>
