@@ -41,9 +41,10 @@ class Diya:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DIYAAHH-18&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="95%" alt="GitHub profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DIYAAHH-18&theme=tokyonight"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DIYAAHH-18&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" alt="Languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DIYAAHH-18&theme=tokyonight"/>
+<img width="49%" alt="GitHub statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DIYAAHH-18&theme=tokyonight"/>
 
 <img width="95%" src="https://streak-stats.demolab.com?user=DIYAAHH-18&theme=tokyonight&hide_border=true"/>
 
