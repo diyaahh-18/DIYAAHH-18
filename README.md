@@ -62,6 +62,10 @@ tells a part of my developer story.
 
 <div align="center">
 
+### ✧ Let's connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-C4A7E7?style=for-the-badge&logo=linkedin&logoColor=302044)](https://www.linkedin.com/in/diya-kanabar-321a6b404/)
+
 ### 11:11 ✦
 
 *This too shall pass.*
